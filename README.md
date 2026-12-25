@@ -40,6 +40,9 @@ honeywatch/
 *(Running `honeypot.py` creates `honeypot.jsonl` locally — keep live logs out of Git.)*
 
 ---
+git clone https://github.com/pahan-hettiarachchi/honeywatch.git
+cd honeywatch
+---
 
 ## ✅ Requirements
 
