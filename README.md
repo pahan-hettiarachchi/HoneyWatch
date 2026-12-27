@@ -21,6 +21,17 @@ honeypot core.
 
 ---
 
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Screenshot 1](screenshots/Screenshot%202026-12-24%20200332.png) | ![Screenshot 2](screenshots/Screenshot%202026-12-24%20200358.png) |
+| ![Screenshot 3](screenshots/Screenshot%202026-12-24%20200446.png) | ![Screenshot 4](screenshots/Screenshot%202026-12-24%20200506.png) |
+| ![Screenshot 5](screenshots/Screenshot%202026-12-24%20200524.png) | ![Screenshot 6](screenshots/Screenshot%202026-12-24%20200634.png) |
+| ![Screenshot 7](screenshots/Screenshot%202026-12-24%20200710.png) | ![Screenshot 8](screenshots/Screenshot%202026-12-24%20200733.png) |
+
+---
+
 ## 📁 Project Structure
 
 ```text
@@ -195,3 +206,4 @@ characters such as ANSI sequences):
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
+````[cite: 11]
